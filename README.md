@@ -8,7 +8,7 @@
 ## 安装
 
 ```bash
-pip install -e /Users/jingangwangsangou/yl_code/im-bots
+pip install -e /Users/jingangwangsangou/yl_code/im_bots
 ```
 
 ## 飞书机器人
